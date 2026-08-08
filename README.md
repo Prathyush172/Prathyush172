@@ -1,150 +1,243 @@
-<div align="center">
+# Hi 👋, I'm Prathyush P Rao
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=220&section=header&text=Prathyush%20P%20Rao&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20AI%20%26%20ML%20Student&descAlignY=55&descSize=20" width="100%"/>
+### 🚀 AI & ML Student • Generative AI Enthusiast • Full Stack Developer • Problem Solver
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=650&lines=Building+AI-powered+apps+that+solve+real+problems;Exploring+LLMs%2C+RAG+Systems+%26+Generative+AI;Full-Stack+Developer+%7C+ML+Enthusiast;CGPA%3A+9.15%2F10+at+PES+University" alt="Typing SVG" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00FF41&center=true&vCenter=true&width=950&lines=$+whoami;Prathyush+P+Rao;$+role;AI+%26+Full+Stack+Developer;$+interests;GenAI+%7C+LLMs+%7C+RAG+Systems;$+status;Building+AI-Powered+Solutions" />
+</p>
 
-<br/>
+---
 
-<img src="https://komarev.com/ghpvc/?username=Prathyush172&label=Profile%20Views&color=7dd3fc&style=flat" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Prathyush172?label=Followers&style=flat&color=7dd3fc" alt="GitHub followers"/>
+## 👨‍💻 About Me
 
-</div>
+<table>
+<tr>
+<td width="65%">
 
-<br/>
+🎓 B.Tech in Artificial Intelligence & Machine Learning, PES University
 
-## 🧠 Who I Am
+🏆 CNR Rao Merit Scholarship Recipient
 
-```typescript
-const prathyush = {
-  title: "B.Tech AI & ML Student",
-  stack: [
-    "Python", "C", "JavaScript",
-    "React.js", "Node.js", "Express.js", "Flask",
-    "MySQL", "MongoDB",
-    "NumPy", "Pandas", "Scikit-learn",
-    "LLMs", "RAG Systems", "Generative AI", "NLP", "OCR"
-  ],
-  launchedProjects: [
-    "JobShieldAI — AI-Powered Job Scam Detection Platform",
-    "ArogyaAI — AI-Powered Rural Healthcare Assistant",
-    "RentEasy — Rental Property Management Platform",
-    "Stock Trend Prediction — ML-Based Market Analysis"
-  ],
-  certifications: [
-    "CNR Rao Merit Scholarship Recipient",
-    "State-Level Hackathon Winner (Horcrux) — 2nd Place"
-  ],
-  status: "Pursuing B.Tech in AI & ML @ PES University (CGPA: 9.15/10.0)",
-  openTo: ["Open Source Collaboration", "GenAI & RAG Projects", "Hackathons"]
-};
+🥈 State-Level Hackathon Winner (Horcrux) — Runner-up
+
+💡 Passionate about Generative AI, Large Language Models, and RAG Systems
+
+🌱 Currently building AI-powered applications and client-facing web solutions
+
+💻 Web Development Intern @ InAmigos Foundation
+
+🏓 National-Level Table Tennis Player
+
+</td>
+
+<td width="35%" align="center">
+
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2hkbjVqcjNoOXd4bm51c3l5dXFwNzEza2s4MmdtMWM5MTRianFxcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i1JHRZSXO9LZZDHqii/giphy.gif" width="280"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧠 Current Focus
+
+```text
+Generative AI & LLMs
+RAG Systems
+Machine Learning & NLP
+Data Structures & Algorithms
+Full Stack Web Development
+Scalable AI Applications
 ```
 
-<br/>
+---
+
+## 💼 Experience
+
+**Web Development Intern — InAmigos Foundation (IAF)**
+Jun 2026 – Jul 2026 · Remote
+- Designed and developed a responsive website using modern web technologies
+- Enhanced UX and responsiveness across desktop, tablet, and mobile devices
+- Conducted a Website Improvement Analysis with actionable recommendations
+
+---
+
+## ⚒️ Tech Stack
+
+### 💻 Languages
+
+<table>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=python" width="50"/><br><sub><b>Python</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=c" width="50"/><br><sub><b>C</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=javascript" width="50"/><br><sub><b>JavaScript</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=html" width="50"/><br><sub><b>HTML</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=css" width="50"/><br><sub><b>CSS</b></sub></td>
+</tr>
+</table>
+
+### 🌐 Web Development
+
+<table>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=react" width="50"/><br><sub><b>React</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs" width="50"/><br><sub><b>Node.js</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=express" width="50"/><br><sub><b>Express.js</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=flask" width="50"/><br><sub><b>Flask</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi" width="50"/><br><sub><b>FastAPI</b></sub></td>
+</tr>
+</table>
+
+### 🗄️ Databases
+
+<table>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=mysql" width="50"/><br><sub><b>MySQL</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb" width="50"/><br><sub><b>MongoDB</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=sqlite" width="50"/><br><sub><b>SQLite</b></sub></td>
+</tr>
+</table>
+
+### 🤖 AI, ML & Data Science
+
+<table>
+<tr align="center">
+<td>🧠<br><sub><b>Machine Learning</b></sub></td>
+<td>💬<br><sub><b>NLP</b></sub></td>
+<td>🔎<br><sub><b>OCR</b></sub></td>
+<td>🪄<br><sub><b>LLMs</b></sub></td>
+<td>📚<br><sub><b>RAG Systems</b></sub></td>
+<td>✨<br><sub><b>Generative AI</b></sub></td>
+<td>🔢<br><sub><b>Scikit-learn</b></sub></td>
+<td>🐼<br><sub><b>Pandas</b></sub></td>
+<td>🧮<br><sub><b>NumPy</b></sub></td>
+</tr>
+</table>
+
+### 🛠️ Tools & Platforms
+
+<table>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=git" width="50"/><br><sub><b>Git</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=github" width="50"/><br><sub><b>GitHub</b></sub></td>
+<td><img src="https://skillicons.dev/icons?i=vscode" width="50"/><br><sub><b>VS Code</b></sub></td>
+</tr>
+</table>
+
+---
 
 ## 🚀 Featured Projects
 
-### 📈 Stock Trend Prediction — ML-Based Market Analysis
+### 🛡️ [JobShieldAI](#) — AI-Powered Job Scam Detection Platform
+`Python` `Flask` `Machine Learning` `NLP` `Scikit-learn`
+- Built an AI platform that analyzes job postings and detects potentially fraudulent listings using NLP
+- Designed a risk assessment engine assigning scam probability scores with actionable explanations
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathyush172&repo=STOCK-TREND-PREDICTION&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="Stock Trend Prediction repo card"/>
+### 🏥 [ArogyaAI](#) — AI-Powered Rural Healthcare Assistant
+`React.js` `FastAPI` `Python` `OCR` `Machine Learning` `NLP` `SQLite` `Generative AI`
+- Built an intelligent healthcare assistant improving rural accessibility via symptom-based disease prediction
+- Integrated OCR-based prescription reading and a doctor recommendation system
+- Added multilingual support with a scalable architecture for future telemedicine integration
 
-An ML pipeline for historical stock market analysis with feature engineering, technical indicators, and exploratory data analysis, trained across multiple predictive models for trend forecasting.
+### 📈 [Stock Trend Prediction](#) — ML-Based Market Analysis
+`Python` `Pandas` `NumPy` `Scikit-learn`
+- Built an ML pipeline for historical stock analysis with feature engineering and technical indicators
+- Trained and evaluated multiple predictive models to support data-driven trend forecasting
 
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| Data | Pandas, NumPy |
-| ML | Scikit-learn |
+> 🔗 Replace the `#` links above with your actual GitHub repo URLs.
 
-[🔗 Code](https://github.com/Prathyush172/STOCK-TREND-PREDICTION)
+---
 
-<br/>
+## 🏆 Achievements
 
-### 🏥 ArogyaAI — AI-Powered Rural Healthcare Assistant
+🏅 CNR Rao Merit Scholarship Recipient
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathyush172&repo=ArogyaAI-AI-Powered-Rural-Healthcare-Assistant&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="ArogyaAI repo card"/>
+🥈 State-Level Hackathon Winner (Horcrux) — Runner-up
 
-An intelligent healthcare assistant designed to improve accessibility in rural communities via symptom-based disease prediction, OCR-based prescription reading, and a doctor recommendation system with multilingual support.
+📚 CGPA: 9.15 / 10.0
 
-| Layer | Technology |
-|---|---|
-| Frontend | React.js |
-| Backend | FastAPI, Python |
-| AI/ML | OCR, Machine Learning, NLP, Generative AI |
-| Database | SQLite |
+⭐ PUC Score: 97.33%
 
-[🔗 Code](https://github.com/Prathyush172/ArogyaAI-AI-Powered-Rural-Healthcare-Assistant)
+💯 Class X Score: 98.72%
 
-<br/>
+🏓 National-Level Table Tennis Player
 
-## 🛠️ Tech Stack
+💻 Active Problem Solver on HackerRank
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=py,c,js" alt="Languages"/>
+---
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,html,css" alt="Frontend"/>
+## 📊 GitHub Statistics
 
-**Backend / Infra**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Backend and Infra"/>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Prathyush172&theme=tokyonight&hide_border=true"
+    alt="Prathyush's GitHub Streak"
+  />
+</p>
 
-**AI / Database**
-<br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,mysql,mongodb" alt="AI and Database"/>
+---
 
-**Dev Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Dev Tools"/>
+## 📈 Contribution Graph
 
-<br/>
+<!-- ACTIVITY-GRAPH-START -->
 
-## 📊 GitHub Stats
+[![Prathyush's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Prathyush172&theme=tokyo-night)](https://github.com/Prathyush172)
 
-<div align="center">
+<!-- ACTIVITY-GRAPH-END -->
 
-<img src="https://github-readme-stats.vercel.app/api?username=Prathyush172&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&hide_border=false" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathyush172&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&hide_border=false" alt="Top Languages"/>
+---
 
-<img src="https://streak-stats.demolab.com?user=Prathyush172&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
+## 🔨 Currently Learning
 
-</div>
+* Large Language Models & RAG Systems
+* Generative AI
+* Advanced NLP
+* System Design
+* Advanced DSA
 
-<br/>
+---
 
-## 🏆 Trophies
+## ⚡ Fun Facts
 
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Prathyush172&theme=nord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
-</div>
+🏓 National-level table tennis taught me focus, discipline, and how to stay calm under pressure.
 
-<br/>
+🤖 I love building AI systems that solve real, practical problems — from job scam detection to rural healthcare access.
 
-## 📈 Contribution Activity
+🌍 I speak four languages: English, Hindi, Kannada, and Tulu.
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prathyush172&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" alt="Contribution Graph"/>
-</div>
+💻 Turning ideas into working products is what excites me most about engineering.
 
-<br/>
+---
 
-## 🔗 Connect With Me
+## 💭 Philosophy
 
-<div align="center">
+> Learn relentlessly.
+>
+> Build consistently.
+>
+> Solve real problems.
+>
+> Stay curious.
 
-<a href="https://www.linkedin.com/in/prathyush-rao" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:raoprathyush7@gmail.com">
-  <img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+---
 
-</div>
+## 🤝 Connect With Me
 
-<br/>
+📧 Email: [raoprathyush7@gmail.com](mailto:raoprathyush7@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer&animation=twinkling" width="100%"/>
+💼 LinkedIn: [Prathyush P Rao](https://www.linkedin.com/in/prathyush-rao)
+
+🌐 GitHub: [github.com/Prathyush172](https://github.com/Prathyush172)
+
+📱 Phone: +91 9353587405
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my profile ⭐
+</h3>
+
+<p align="center">
+Building • Learning • Improving
+</p>
